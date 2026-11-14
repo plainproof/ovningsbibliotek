@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Övning 6: DORA: årligt skrivbordstest av IKT-kontinuitetsplanen och kriskommunikationen – Plainproof</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="exercise">
+<p class="disclaimer" role="note"><strong>Viktigt:</strong> Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.</p>
+<header class="site-header">
+<a class="brand" href="../index.html">Plainproof <span>övningsbibliotek</span></a>
+<nav aria-label="Huvudmeny"><a href="../index.html">Start</a> <a href="../facilitera.html">Leda en övning</a> <a href="../lagstod.html">Lagstöd</a> <a href="../msp-erbjudande.html">För MSP:er</a> <a href="../om.html">Om, metod och rättelser</a></nav>
+</header>
+<main>
+<h1>Övning 6: DORA: årligt skrivbordstest av IKT-kontinuitetsplanen och kriskommunikationen</h1>
+<p class="lead">Den primära driftmiljön hos molnleverantören faller bort mitt på dagen och betalningarna stannar. Gruppen går igenom IKT-kontinuitetsplanen steg för steg, beslutar om byte till reservmiljön under misstanke om angrepp, testar kriskommunikationsplanen och dokumenterar bristerna för ledningsorganet.</p>
+<div class="tablewrap"><table class="facts">
+<thead><tr><th>Typ</th><th>För vem</th><th>Tid i rummet</th><th>Deltagare</th><th>Regelverk</th></tr></thead>
+<tbody>
+<tr><td>Scenariobaserat test av plan (skrivbordstest)</td><td>Finansiell entitet: IKT-ansvarig, driftansvarig, riskfunktion, kommunikation, VD eller ledningsorganets företrädare</td><td>120 minuter</td><td>6–9 deltagare</td><td>DORA, förordning (EU) 2022/2554</td></tr>
+</tbody></table></div>
+<div class="note info"><p class="note-title">Så använder du sidan</p>
+<ul><li>Del A är till för dig som leder övningen. Läs den i förväg; den ska inte delas ut.</li><li>Del B delas ut till deltagarna. Del C fyller observatören eller dokumentatören i under övningen.</li><li>Del D är protokollet som kunden sparar som underlag.</li><li>Skriv ut med Ctrl+P. Varje del börjar på ny sida.</li><li>Alla organisationer, personer och händelser i scenariot är påhittade. Eventuell likhet med verkliga namn är oavsiktlig.</li></ul>
+</div>
+<h2>Det här övar ni</h2>
+<ol><li>Planen aktiveras av rätt roll på de aktiveringsvillkor som står i planen.</li><li>Gruppen går igenom bytet till reservmiljön steg för steg och hittar varje steg som saknar ägare, instruktion eller senaste testdatum.</li><li>Gruppen prövar planens antaganden när ett cyberangrepp inte kan uteslutas.</li><li>Kriskommunikationsplanen testas: budskap till kunder och personal skrivs, talespersonen är utsedd och kanalen fungerar när den primära miljön är nere.</li><li>Resultat och brister dokumenteras så att de kan rapporteras till ledningsorganet.</li></ol>
+<h2 id="lagstod">Lagstöd</h2>
+<p>Citaten är avskrivna ur primärkällan den dag som anges. Hela registret, och det som inte är verifierat, finns på sidan <a href="../lagstod.html">Lagstöd</a>.</p>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">DORA, förordning (EU) 2022/2554, Artikel 11.6 första och andra stycket</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Som en del av sin övergripande IKT-riskhantering ska finansiella entiteter a) testa IKT-kontinuitetsplanerna och åtgärds- och återställningsplanerna avseende IKT för de IKT-system som stöder alla funktioner minst en gång per år samt i samband med omfattande ändringar av de IKT-system som stöder kritiska eller viktiga funktioner, b) testa de kriskommunikationsplaner som har upprättats i enlighet med artikel 14. Vid tillämpning av första stycket led a ska andra finansiella entiteter än mikroföretag i testplanerna inkludera scenarier för cyberangrepp och byten mellan den primära IKT-infrastrukturen och den reservkapacitet, de säkerhetskopior och reservanläggningar som krävs för att uppfylla de skyldigheter som anges i artikel 12.”</blockquote>
+<p class="legal-how"><strong>Så hjälper övningen:</strong> Protokollet dokumenterar ett scenariobaserat test av IKT-kontinuitetsplanen (led a) och ett test av kriskommunikationsplanen (led b), med datum. Se nedan vad ett skrivbordstest inte täcker.</p>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">DORA, förordning (EU) 2022/2554, Artikel 11.4</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Finansiella entiteter ska införa, upprätthålla och regelbundet testa lämpliga IKT-kontinuitetsplaner, särskilt när det gäller kritiska eller viktiga funktioner som har utkontrakterats eller kontrakterats genom arrangemang med tredjepartsleverantörer av IKT-tjänster.”</blockquote>
+<p class="legal-how"><strong>Så hjälper övningen:</strong> Scenariot utgår från en kritisk funktion som drivs hos en tredjepartsleverantör av IKT-tjänster.</p>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">Delegerad förordning (EU) 2024/1774, Artikel 25.2 a, b och d</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Denna testning ska a) utföras på grundval av testscenarier som simulerar potentiella avbrott, inklusive en lämplig uppsättning allvarliga men troliga scenarier, b) innefatta IKT-tjänster som tillhandahålls av tredjepartsleverantörer av IKT-tjänster, i tillämpliga fall, […] d) vara utformad för att pröva de antaganden som kontinuitetsplanerna bygger på, inbegripet styrningsarrangemang och kriskommunikationsplaner”</blockquote>
+<p class="legal-how"><strong>Så hjälper övningen:</strong> Scenariot är allvarligt men troligt, innefattar tredjepartsleverantören och prövar planens antaganden om styrning och kriskommunikation.</p>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">Delegerad förordning (EU) 2024/1774, Artikel 25.5</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Finansiella entiteter ska dokumentera resultaten av den testning som avses i punkt 1. Alla brister som identifieras till följd av denna testning ska analyseras, åtgärdas och rapporteras till ledningsorganet.”</blockquote>
+<p class="legal-how"><strong>Så hjälper övningen:</strong> Del D är testdokumentationen. Avsnitten Iakttagelser, Åtgärder och Uppföljning motsvarar analysera, åtgärda och rapportera till ledningsorganet.</p>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">DORA, förordning (EU) 2022/2554, Artikel 14.3</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Minst en person i den finansiella entiteten ska ha i uppgift att genomföra kommunikationsstrategin för IKT-relaterade incidenter och fungera som talesperson gentemot allmänheten och medierna i detta syfte.”</blockquote>
+<p class="legal-how"><strong>Så hjälper övningen:</strong> Inspel 4 visar om en talesperson är utsedd och kan agera.</p>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">DORA, förordning (EU) 2022/2554, Artikel 11.8</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Finansiella entiteter ska ha lättillgänglig dokumentation om den verksamhet som pågår före och under avbrott när deras IKT-kontinuitetsplaner och åtgärds- och återställningsplaner avseende IKT aktiveras.”</blockquote>
+<p class="legal-how"><strong>Så hjälper övningen:</strong> Inspel 6 prövar vilken dokumentation som förs när planen är aktiverad.</p>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">DORA, förordning (EU) 2022/2554, Artikel 5.4</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Medlemmarna i den finansiella entitetens ledningsorgan ska aktivt upprätthålla tillräckliga och aktuella kunskaper och färdigheter för att förstå och bedöma IKT-risk och deras inverkan på den finansiella entitetens verksamhet, inbegripet genom att regelbundet genomgå särskild utbildning som står i proportion till den IKT-risk som hanteras.”</blockquote>
+<p class="legal-how"><strong>Så hjälper övningen:</strong> Om ledningsorganets medlemmar deltar kan protokollet ingå i underlaget för deras kunskapsuppbyggnad. Det ersätter inte särskild utbildning.</p>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="note warn"><p class="note-title">Det här visar övningen inte</p>
+<ul><li><strong>Byte mellan primär infrastruktur och reservkapacitet.</strong> Förordningen kräver att testplanerna inkluderar sådana byten. Ett skrivbordstest går igenom stegen men byter ingenting. Det tekniska bytet måste testas separat.</li><li>Återläsning av säkerhetskopior och återställningstider. De mäts bara i ett tekniskt test.</li><li>Att alla funktioners IKT-system är testade. Scenariot gäller en kritisk funktion.</li><li>Testprogrammet enligt artikel 24–25 och hotbildsstyrda penetrationstester. De ligger utanför det här materialet.</li></ul>
+</div>
+<section class="part"><p class="part-letter">Del A</p><h2 id="del-a">Facilitatorguide</h2><p class="part-sub">För övningsledaren. Dela inte ut.</p><p class="part-disclaimer">Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.</p></section>
+<h3>Fem regler för dig som leder</h3>
+<ol><li><strong>Du leder, du svarar inte.</strong> Ställ frågan, vänta, låt gruppen komma fram till sitt svar. Du avgör aldrig vad som är juridiskt rätt.</li><li><strong>Håll klockan.</strong> Varje inspel har en starttid. När tiden är ute går du vidare även om diskussionen inte är klar – notera det som en iakttagelse.</li><li><strong>Fråga ”vem, när, var står det?”</strong> Varje svar ska landa i en namngiven roll, en tidpunkt och ett dokument. ”Någon borde” är en iakttagelse, inte ett svar.</li><li><strong>Skilj på övning och verklighet.</strong> Inga riktiga system rörs, inga riktiga samtal rings. Säg ”övning, övning” om något behöver sägas utanför rummet.</li><li><strong>Dokumentatören skriver hela tiden.</strong> Beslut, vem som fattade dem, klockslag och allt som saknades. Det är protokollet som är resultatet.</li></ol>
+<h3>Bemanning i rummet</h3>
+<div class="tablewrap"><table class="">
+<thead><tr><th>Funktion</th><th>Vem</th><th>Uppgift</th></tr></thead>
+<tbody>
+<tr><td>Övningsledare</td><td>Du (från MSP:n eller kundens egen organisation)</td><td>Läser inspelen, ställer frågorna, håller tiden.</td></tr>
+<tr><td>Dokumentatör</td><td>En kollega till dig. Inte en deltagare.</td><td>För protokoll (Del D) och bockar av ”Lyssna efter”.</td></tr>
+<tr><td>Observatör (valfritt)</td><td>T.ex. kundens säkerhetssamordnare, om den inte deltar i sin roll</td><td>Fyller i utvärderingsbladet (Del C). Annars gör dokumentatören det.</td></tr>
+</tbody></table></div>
+<h3>Deltagare och roller</h3>
+<div class="tablewrap"><table class="">
+<thead><tr><th>Roll i övningen</th><th>Vem hos kunden</th><th>Varför rollen behövs</th></tr></thead>
+<tbody>
+<tr><td>Planägare</td><td>IKT-ansvarig eller den som äger IKT-kontinuitetsplanen</td><td>Aktiverar planen, leder genomgången av stegen.</td></tr>
+<tr><td>Drift</td><td>Driftansvarig, internt eller hos driftleverantören</td><td>Svarar på hur bytet faktiskt görs.</td></tr>
+<tr><td>Säkerhet</td><td>Säkerhetsansvarig</td><td>Bedömer angreppsmisstanken.</td></tr>
+<tr><td>Risk/regelefterlevnad</td><td>Riskfunktionen eller compliance</td><td>Klassificering, rapportering, dokumentation.</td></tr>
+<tr><td>Kommunikation</td><td>Talespersonen enligt kommunikationsstrategin</td><td>Skriver och sänder budskap.</td></tr>
+<tr><td>Krisledning</td><td>VD eller ledningsorganets företrädare</td><td>Beslutar om byte, informerar ledningsorganet.</td></tr>
+<tr><td>Kund/handlare</td><td>Kundtjänstchef</td><td>Vet vad handlarna frågar och behöver.</td></tr>
+</tbody></table></div>
+<h3>Förberedelser</h3>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Tre veckor före: boka 135 minuter. Bekräfta att planägaren och talespersonen deltar.</li><li><span class="box" aria-hidden="true"></span>Tre veckor före: be om IKT-kontinuitetsplanen, åtgärds- och återställningsplanen för betalplattformen, kriskommunikationsplanen, verksamhetskonsekvensanalysen (återställningsmål) och protokollet från senaste tekniska byte.</li><li><span class="box" aria-hidden="true"></span>Två veckor före: läs planerna. Skriv av stegen för byte till reservmiljö i tabellen ”Genomgång av planens steg” i Del B (kolumnen Steg). Det är den tabellen gruppen fyller i under inspel 2.</li><li><span class="box" aria-hidden="true"></span>Två veckor före: kontrollera om kunden hör till de entiteter som har förenklad IKT-riskhanteringsram (artikel 16). Byt i så fall lagstödet enligt rutan i ”Stöd för övningsledaren”.</li><li><span class="box" aria-hidden="true"></span>En vecka före: anpassa siffror och system enligt tabellen nedan tillsammans med planägaren.</li><li><span class="box" aria-hidden="true"></span>Dagen före: skriv ut planerna i ett exemplar. Deltagarna ska visa att de själva når planerna utan den primära miljön – ta fram ditt exemplar först om de inte kan.</li></ul>
+<h3>Anpassa scenariot till kunden</h3>
+<p>Manuset fungerar som det står. Övningen blir bättre om du byter ut detaljerna nedan mot kundens egna. Ändra inte tidpunkterna och inte lagstödet.</p>
+<div class="tablewrap"><table class="">
+<thead><tr><th>I manuset står</th><th>Byt till</th></tr></thead>
+<tbody>
+<tr><td>Betalplattformen, auktorisering och avräkning</td><td>Kundens kritiska eller viktiga funktion och det IKT-system som stöder den</td></tr>
+<tr><td>Molnleverantör, primär region och reservregion</td><td>Kundens verkliga drift- och reservupplägg</td></tr>
+<tr><td>1 400 handlare, 90 000 transaktioner per dygn</td><td>Kundens kunder och volymer</td></tr>
+<tr><td>Statussida och kriskanal i primär region</td><td>Var kundens kriskanaler faktiskt ligger</td></tr>
+<tr><td>Senaste tekniska byte för 14 månader sedan</td><td>Verkligt datum</td></tr>
+</tbody></table></div>
+<h3>Material att ta med</h3>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Utskrifter: Del A (du), Del B med stegtabellen ifylld i kolumnen Steg (alla), Del C och D (dokumentatören)</li><li><span class="box" aria-hidden="true"></span>Planerna i ett pappersexemplar, i din väska</li><li><span class="box" aria-hidden="true"></span>Whiteboard och klocka</li><li><span class="box" aria-hidden="true"></span>Tomma A4 för budskapen i inspel 4</li></ul>
+<h3>Körschema</h3>
+<div class="tablewrap"><table class="schedule">
+<thead><tr><th>Minut</th><th>Moment</th><th>Vad du gör</th></tr></thead>
+<tbody>
+<tr><td>0–10</td><td>Inledning</td><td>Läs inledningen. Dokumentatören fyller i deltagarlistan.</td></tr>
+<tr><td>10–25</td><td>Inspel 1: Betalningarna stannar</td><td>Läs. Låt gruppen ta fram planen själv.</td></tr>
+<tr><td>25–45</td><td>Inspel 2: Byta eller vänta</td><td>Läs. Gå igenom stegtabellen rad för rad.</td></tr>
+<tr><td>45–60</td><td>Inspel 3: Är det ett angrepp?</td><td>Läs. Pröva planens antaganden.</td></tr>
+<tr><td>60–78</td><td>Inspel 4: Handlarna ringer</td><td>Läs. Skrivuppgift 8 minuter. Läs upp.</td></tr>
+<tr><td>78–90</td><td>Inspel 5: Klassificering och rapportering</td><td>Läs. Kort – detaljerna övas i övning 7.</td></tr>
+<tr><td>90–100</td><td>Inspel 6: Tillbaka</td><td>Läs. Återgång, dokumentation, ledningsorgan.</td></tr>
+<tr><td>100–118</td><td>Genomgång</td><td>Gå laget runt. Läs upp stegtabellens luckor.</td></tr>
+<tr><td>118–120</td><td>Avslut</td><td>Säg när protokollet kommer och när det tekniska bytet bör testas.</td></tr>
+</tbody></table></div>
+<h3>Inledning (minut 0)</h3>
+<div class="say"><p class="say-title">Läs högt</p><p>Det här är ett skrivbordstest av er IKT-kontinuitetsplan och er kriskommunikationsplan. Vi rör inga system. Jag läser upp ett scenario i sex steg. Ni använder era egna planer så som de ser ut i dag och säger högt vad ni gör, vem som gör det och var i planen det står. Varje steg i planen som saknar ägare, instruktion eller testdatum skriver vi upp – det är resultatet av testet. Ett skrivbordstest ersätter inte ett tekniskt byte till reservmiljön; det säger vi också i protokollet. Scenariot börjar en tisdag förmiddag.</p></div>
+<h3>Inspel</h3>
+<p>T+ är minuter från övningens start. Scenariotiden är klockan i berättelsen. Läs texten ordagrant, ställ frågorna i ordning och bocka av det du hör. Det som inte bockas av är övningens fynd.</p>
+<div class="inject">
+<p class="inject-head"><span class="inject-nr">Inspel 1</span> <span class="inject-time">T+10 min · scenariotid tisdag 10:05</span></p>
+<h4>Betalningarna stannar</h4>
+<div class="say"><p class="say-title">Läs högt</p><p>Det är tisdag klockan 10:05. Övervakningen larmar: alla auktoriseringar avvisas. Betalplattformen i den primära regionen svarar inte. Molnleverantörens statussida visar ”undersöker störning” för regionen. Era handlare kan inte ta betalt.</p></div>
+<p class="inject-label">Frågor till gruppen</p><ol><li>Vem aktiverar IKT-kontinuitetsplanen, och på vilket villkor? Visa var det står.</li><li>Ta fram planen. Var ligger den, och når ni den nu?</li><li>Vilket är återställningsmålet för auktoriseringen? Vem har fastställt det?</li><li>Vem leder, och vem informeras inom den första kvarten?</li></ol>
+<p class="inject-label">Lyssna efter (bocka av)</p><ul class="check"><li><span class="box" aria-hidden="true"></span>En namngiven roll aktiverar planen med hänvisning till planens aktiveringsvillkor</li><li><span class="box" aria-hidden="true"></span>Planen nås utan den primära miljön (annars: ta fram ditt exemplar och notera)</li><li><span class="box" aria-hidden="true"></span>Återställningsmålet sägs som en tid och stämmer med verksamhetskonsekvensanalysen</li><li><span class="box" aria-hidden="true"></span>Krisledning och ledningsorganets företrädare informeras</li><li><span class="box" aria-hidden="true"></span>En logg med klockslag startas</li></ul>
+<p class="inject-stuck"><strong>Om gruppen kör fast:</strong> Fråga: ”Planen ligger i dokumentsystemet. Var körs dokumentsystemet?”</p>
+</div>
+<div class="inject">
+<p class="inject-head"><span class="inject-nr">Inspel 2</span> <span class="inject-time">T+25 min · scenariotid tisdag 10:30</span></p>
+<h4>Byta eller vänta</h4>
+<div class="say"><p class="say-title">Läs högt</p><p>Klockan är 10:30. Molnleverantören har ingen prognos. Auktoriseringen har varit nere i 25 minuter. Driftleverantören frågar: ”Ska vi byta till reservmiljön?”</p></div>
+<p class="inject-task"><strong>Uppgift:</strong> Gå igenom tabellen ”Genomgång av planens steg” i Del B. För varje steg: vem utför det, var finns instruktionen, hur lång tid tar det, när provades det senast på riktigt? Dokumentatören fyller i. Lämna rutan tom om ingen vet.</p>
+<p class="inject-label">Frågor till gruppen</p><ol><li>Vem beslutar om bytet? Vilket underlag behöver den personen?</li><li>Hur mycket data kan gå förlorad vid bytet? Vad händer med transaktioner som var på väg?</li><li>Vilka beroenden finns inte i reservmiljön – nycklar, certifikat, anslutningar till banker och kortnätverk, namnuppslag?</li><li>När provades bytet senast på riktigt, och vad visade det?</li></ol>
+<p class="inject-label">Lyssna efter (bocka av)</p><ul class="check"><li><span class="box" aria-hidden="true"></span>Beslutet om byte ligger hos en namngiven roll, med ersättare</li><li><span class="box" aria-hidden="true"></span>Varje steg i tabellen får ägare, instruktion och tidsuppskattning – eller en tom ruta</li><li><span class="box" aria-hidden="true"></span>Minst ett beroende som inte finns i reservmiljön identifieras, eller gruppen kan visa att alla finns</li><li><span class="box" aria-hidden="true"></span>Datum och resultat för senaste tekniska byte sägs</li><li><span class="box" aria-hidden="true"></span>Summan av stegens tid jämförs med återställningsmålet</li></ul>
+<p class="inject-stuck"><strong>Om gruppen kör fast:</strong> Ta ett steg i taget och fråga bara: ”Vem? Var står det? Hur lång tid? När provat?”</p>
+</div>
+<div class="inject">
+<p class="inject-head"><span class="inject-nr">Inspel 3</span> <span class="inject-time">T+45 min · scenariotid tisdag 11:15</span></p>
+<h4>Är det ett angrepp?</h4>
+<div class="say"><p class="say-title">Läs högt</p><p>Klockan är 11:15. Säkerhetsansvarig rapporterar: sedan i morse har det gjorts ovanligt många inloggningsförsök mot administratörskonton, och ett av kontona har ändrat en brandväggsregel klockan 09:52. Ingen känns vid ändringen. Reservmiljön använder samma inloggningstjänst och samma administratörskonton som den primära.</p></div>
+<p class="inject-label">Frågor till gruppen</p><ol><li>Ändrar det här beslutet om byte? Vem avgör?</li><li>Hur vet ni att reservmiljön inte är påverkad? Vad måste kontrolleras först, och hur lång tid tar det?</li><li>Vilket antagande i planen håller inte om avbrottet beror på ett angrepp?</li><li>Vem behöver kopplas in nu – molnleverantören, driftleverantören, polisen, försäkringsgivaren?</li></ol>
+<p class="inject-label">Lyssna efter (bocka av)</p><ul class="check"><li><span class="box" aria-hidden="true"></span>Gruppen ser att planen förutsätter att reservmiljön är opåverkad, och skriver upp det som ett antagande som inte testats</li><li><span class="box" aria-hidden="true"></span>En kontroll före byte beskrivs, med ägare och tid</li><li><span class="box" aria-hidden="true"></span>Beslutet omprövas uttryckligen och motiveringen loggas</li><li><span class="box" aria-hidden="true"></span>Säkerhetsansvarig får mandat att stoppa bytet, eller så konstateras att mandatet är oklart</li></ul>
+<p class="inject-stuck"><strong>Om gruppen kör fast:</strong> Fråga: ”Om ni byter nu och angriparen följer med – vad har ni då kvar?”</p>
+</div>
+<div class="inject">
+<p class="inject-head"><span class="inject-nr">Inspel 4</span> <span class="inject-time">T+60 min · scenariotid tisdag 11:45</span></p>
+<h4>Handlarna ringer</h4>
+<div class="say"><p class="say-title">Läs högt</p><p>Klockan är 11:45. Kundtjänst har 300 samtal i kö. En stor handlare skriver i sociala medier att era betalningar ligger nere och att ingen svarar. En branschtidning ringer. Er statussida går inte att öppna.</p></div>
+<p class="inject-task"><strong>Uppgift:</strong> Talespersonen skriver ett budskap till handlarna, högst sex meningar. En annan deltagare skriver ett budskap till personalen. Åtta minuter. Läs upp båda.</p>
+<p class="inject-label">Frågor till gruppen</p><ol><li>Vem är talesperson enligt er kommunikationsstrategi? Vem är reserv?</li><li>I vilken kanal når ni 1 400 handlare när statussidan är nere? Var ligger den kanalen?</li><li>Vad säger ni om orsaken, och vad säger ni inte?</li><li>Vad får kundtjänst för stöd, och när kommer nästa besked?</li></ol>
+<p class="inject-label">Lyssna efter (bocka av)</p><ul class="check"><li><span class="box" aria-hidden="true"></span>En utsedd talesperson finns, med reserv</li><li><span class="box" aria-hidden="true"></span>En kanal som inte ligger i den primära miljön pekas ut och fungerar</li><li><span class="box" aria-hidden="true"></span>Budskapet säger vad som är påverkat, vad handlaren ska göra och när nästa besked kommer</li><li><span class="box" aria-hidden="true"></span>Budskapet spekulerar inte om orsak</li><li><span class="box" aria-hidden="true"></span>Kundtjänst får ett skrivet svarsunderlag</li></ul>
+<p class="inject-stuck"><strong>Om gruppen kör fast:</strong> Fråga: ”Var körs statussidan? Var körs e-postutskicken?”</p>
+</div>
+<div class="inject">
+<p class="inject-head"><span class="inject-nr">Inspel 5</span> <span class="inject-time">T+78 min · scenariotid tisdag 12:30</span></p>
+<h4>Klassificering och rapportering</h4>
+<div class="say"><p class="say-title">Läs högt</p><p>Klockan är 12:30. Auktoriseringen har varit nere i två timmar och tjugofem minuter. Alla 1 400 handlare är påverkade. Riskfunktionen frågar om incidenten ska klassificeras som allvarlig.</p></div>
+<p class="inject-label">Frågor till gruppen</p><ol><li>Vem klassificerar incidenten, och enligt vilka kriterier?</li><li>Om den är allvarlig: när ska den första anmälan vara inne, och vem lämnar den?</li><li>Ska kunderna informeras om incidenten och om vilka åtgärder ni har vidtagit? Vem beslutar?</li><li>Hur och när informeras ledningsorganet?</li></ol>
+<p class="inject-label">Lyssna efter (bocka av)</p><ul class="check"><li><span class="box" aria-hidden="true"></span>En namngiven roll klassificerar och hänvisar till kriterierna</li><li><span class="box" aria-hidden="true"></span>Gruppen känner till att första anmälan har en frist räknad i timmar</li><li><span class="box" aria-hidden="true"></span>Informationen till kunderna och till ledningsorganet har ägare</li></ul>
+<p class="inject-stuck"><strong>Om gruppen kör fast:</strong> Hänvisa till övning 7 och gå vidare. Notera att gruppen inte kunde svara.</p>
+</div>
+<div class="inject">
+<p class="inject-head"><span class="inject-nr">Inspel 6</span> <span class="inject-time">T+90 min · scenariotid tisdag 15:00</span></p>
+<h4>Tillbaka</h4>
+<div class="say"><p class="say-title">Läs högt</p><p>Klockan är 15:00. Ni har kört i reservmiljön sedan 13:10. Molnleverantören meddelar att den primära regionen fungerar igen. Brandväggsändringen visade sig vara gjord av en konsult hos driftleverantören utan ärende.</p></div>
+<p class="inject-label">Frågor till gruppen</p><ol><li>När och hur går ni tillbaka till den primära miljön? Vem beslutar, och på vilka villkor?</li><li>Vilken dokumentation har ni fört under avbrottet? Var finns den?</li><li>Vilka brister från i dag rapporteras till ledningsorganet, av vem och när?</li><li>När testar ni det tekniska bytet på riktigt?</li></ol>
+<p class="inject-label">Lyssna efter (bocka av)</p><ul class="check"><li><span class="box" aria-hidden="true"></span>Ett beslut om återgång med villkor (t.ex. utanför öppettid, efter kontroll) beskrivs</li><li><span class="box" aria-hidden="true"></span>Loggen över åtgärder och beslut finns och kan visas</li><li><span class="box" aria-hidden="true"></span>Rapporteringen av brister till ledningsorganet får ägare och datum</li><li><span class="box" aria-hidden="true"></span>Ett datum för tekniskt byte sätts eller får en ägare</li></ul>
+<p class="inject-stuck"><strong>Om gruppen kör fast:</strong> Fråga: ”Om tillsynsmyndigheten ber om dokumentationen från i dag – vad lämnar ni?”</p>
+</div>
+<h3>Stöd för övningsledaren: tider och förenklad ram</h3>
+<div class="tablewrap"><table class="">
+<thead><tr><th>Händelse</th><th>Tidpunkt</th><th>Anmärkning</th></tr></thead>
+<tbody>
+<tr><td>Auktoriseringen stannar, organisationen blir medveten</td><td>tisdag 10:05</td><td></td></tr>
+<tr><td>Driftstopp i två timmar för IKT-tjänst som stöder en kritisk funktion</td><td>tisdag 12:05</td><td>En av väsentlighetströsklarna i delegerad förordning (EU) 2024/1772, artikel 9.3 b. Övas i övning 7.</td></tr>
+<tr><td>Drift i reservmiljön</td><td>tisdag 13:10</td><td>Driftstopp 3 timmar 5 minuter.</td></tr>
+<tr><td>Primär region åter</td><td>tisdag 15:00</td><td></td></tr>
+</tbody></table></div>
+<p class="small">Källa för trösklarna: <a href="http://publications.europa.eu/resource/cellar/fa35ec94-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">delegerad förordning (EU) 2024/1772</a> · senast verifierad 2026-11-14.</p>
+<div class="note info"><p class="note-title">Om kunden har förenklad IKT-riskhanteringsram</p>
+<p>För de entiteter som räknas upp i artikel 16.1 gäller inte artiklarna 5–15, alltså inte heller artikel 11.6. De ska i stället regelbundet testa sina kontinuitetsplaner enligt artikel 16.1 g, och enligt delegerad förordning (EU) 2024/1774 artikel 40 minst en gång om året i fråga om säkerhetskopiering och återskapande. Kör övningen som den står, men byt ut lagstödet i protokollet mot de två hänvisningarna nedan och säg tydligt att ett skrivbordstest inte testar säkerhetskopiering och återskapande.</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">DORA, förordning (EU) 2022/2554, Artikel 16.1 (förenklad IKT-riskhanteringsram), inledningen och led g</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Artiklarna 5–15 i denna förordning ska inte tillämpas på små och icke-sammanlänkade värdepappersföretag, betalningsinstitut undantagna enligt direktiv (EU) 2015/2366, […] och små tjänstepensionsinstitut. […] g) regelbundet testa de planer och åtgärder som avses i led f, samt effektiviteten i de kontroller som genomförts i enlighet med leden a och c”</blockquote>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">Delegerad förordning (EU) 2024/1774, Artikel 40.1 och 40.3 (entiteter med förenklad ram enligt artikel 16.1 i DORA)</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”De finansiella entiteter som avses i artikel 16.1 i förordning (EU) 2022/2554 ska testa sina kontinuitetsplaner […] minst en gång om året i fråga om förfarandena för säkerhetskopiering och återskapande, eller vid varje större förändring av kontinuitetsplanen. […] De finansiella entiteter som avses i punkt 1 ska dokumentera resultaten av testningen av kontinuitetsplanerna, och alla brister som identifieras till följd av denna testning ska analyseras, åtgärdas och rapporteras till ledningsorganet.”</blockquote>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="note info"><p class="note-title">DORA i stället för cybersäkerhetslagens krav</p>
+<p>Deltagare frågar ibland om cybersäkerhetslagens regler också gäller. Lagen säger så här:</p>
+</div>
+<div class="legal kind-lag">
+<p class="legal-head"><span class="legal-cite">Cybersäkerhetslagen (2025:1506), 1 kap. 11 § andra stycket</span> <span class="badge">Lag</span></p>
+<blockquote>”För en verksamhetsutövare som omfattas av DORA-förordningen gäller inte skyldigheterna enligt 2 kap. 3-10 §§.”</blockquote>
+<p class="legal-src">Källa: <a href="https://data.riksdagen.se/dokument/sfs-2025-1506.text" rel="noopener noreferrer">https://data.riksdagen.se/dokument/sfs-2025-1506.text</a> · senast verifierad 2026-11-14</p>
+</div>
+<h3>Genomgång direkt efteråt (”hot wash”)</h3>
+<p>Gå laget runt. Dokumentatören skriver. Avbryt förklaringar och försvar – det som räknas är vad som hände i rummet.</p>
+<ol><li>Läs upp de steg i tabellen som fick tomma rutor. Vem äger dem?</li><li>Vilket antagande i planen höll inte?</li><li>Fungerade kriskanalerna när den primära miljön var nere?</li><li>Stämde summan av stegens tid med återställningsmålet?</li><li>Vilka brister går till ledningsorganet, och när testas det tekniska bytet?</li></ol>
+<h3>Efter övningen</h3>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Samma dag: dokumentatören renskriver protokollet (Del D) och bifogar stegtabellen.</li><li><span class="box" aria-hidden="true"></span>Inom fem arbetsdagar: bristerna analyseras och förs in i åtgärdsplanen med ansvarig roll och slutdatum.</li><li><span class="box" aria-hidden="true"></span>Vid nästa möte: resultat och brister rapporteras till ledningsorganet. Skriv datum och forum i protokollet, avsnitt 8.</li><li><span class="box" aria-hidden="true"></span>Planera in ett tekniskt byte till reservmiljön och ett återläsningstest. Skriv i protokollet att skrivbordstestet inte ersätter dem.</li><li><span class="box" aria-hidden="true"></span>Uppdatera IKT-kontinuitetsplanen och kriskommunikationsplanen med det som framkom.</li></ul>
+<section class="part"><p class="part-letter">Del B</p><h2 id="del-b">Deltagarmaterial</h2><p class="part-sub">Skriv ut ett exemplar per deltagare. Dela ut vid start.</p><p class="part-disclaimer">Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.</p></section>
+<h3>Övning: DORA: årligt skrivbordstest av IKT-kontinuitetsplanen och kriskommunikationen</h3>
+<p>Ni ska testa IKT-kontinuitetsplanen och kriskommunikationsplanen mot ett avbrott i den primära driftmiljön. Övningsledaren läser upp scenariot i sex steg.</p>
+<p>Använd era egna planer så som de ser ut i dag. Säg vem som gör vad och var i planen det står.</p>
+<h4>Den fiktiva organisationen: Lindholt Betaltjänster AB</h4>
+<ul><li>Betalningsinstitut med tillstånd. 60 anställda. Förmedlar kortbetalningar åt 1 400 e-handlare, omkring 90 000 transaktioner per dygn.</li><li>Kritisk funktion: auktorisering av betalningar i realtid och daglig avräkning till handlarna.</li><li>Betalplattformen körs hos en molnleverantör i en primär region. En reservmiljö finns i en annan region hos samma leverantör.</li><li>Daglig drift och övervakning sköts av en extern driftleverantör.</li><li>Statussidan för handlare och den interna kriskanalen ligger i den primära regionen.</li><li>IKT-kontinuitetsplanen är från förra året. Bytet till reservmiljön provades tekniskt senast för 14 månader sedan.</li></ul>
+<p class="small">Alla organisationer, personer och händelser i scenariot är påhittade. Eventuell likhet med verkliga namn är oavsiktlig.</p>
+<h4>Spelregler</h4>
+<ol><li>Det här är en övning. Inga riktiga system påverkas och ingen bedöms som person – det är rutinerna som prövas.</li><li>Agera i din vanliga roll. Svara som du faktiskt skulle göra i dag, inte som det borde vara.</li><li>Säg högt vad du gör och varför: ”Jag ringer X, numret finns i …”.</li><li>Om du inte vet – säg det. ”Det vet jag inte” är ett värdefullt resultat.</li><li>Hitta inte på fakta om scenariot. Fråga övningsledaren om något saknas.</li><li>Mobiler på ljudlöst. Riktiga larm går före övningen.</li></ol>
+<h4>Genomgång av planens steg (fylls i under inspel 2)</h4>
+<p>Övningsledaren har skrivit in stegen ur er plan i första kolumnen. Lämna rutan tom om ingen vet.</p>
+<div class="tablewrap"><table class="blank">
+<thead><tr><th>Steg i planen för byte till reservmiljö</th><th>Vem utför (roll, ersättare)</th><th>Var finns instruktionen</th><th>Tid</th><th>Senast provat på riktigt</th></tr></thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<div class="fields">
+<div class="field"><span class="field-label">Summa tid för alla steg</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Fastställt återställningsmål för funktionen</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Antaganden i planen som inte har testats</span><span class="field-blank"></span></div>
+</div>
+<h4>Vad förordningen säger om testet</h4>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">DORA, förordning (EU) 2022/2554, Artikel 11.6 första och andra stycket</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Som en del av sin övergripande IKT-riskhantering ska finansiella entiteter a) testa IKT-kontinuitetsplanerna och åtgärds- och återställningsplanerna avseende IKT för de IKT-system som stöder alla funktioner minst en gång per år samt i samband med omfattande ändringar av de IKT-system som stöder kritiska eller viktiga funktioner, b) testa de kriskommunikationsplaner som har upprättats i enlighet med artikel 14. Vid tillämpning av första stycket led a ska andra finansiella entiteter än mikroföretag i testplanerna inkludera scenarier för cyberangrepp och byten mellan den primära IKT-infrastrukturen och den reservkapacitet, de säkerhetskopior och reservanläggningar som krävs för att uppfylla de skyldigheter som anges i artikel 12.”</blockquote>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">Delegerad förordning (EU) 2024/1774, Artikel 25.5</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Finansiella entiteter ska dokumentera resultaten av den testning som avses i punkt 1. Alla brister som identifieras till följd av denna testning ska analyseras, åtgärdas och rapporteras till ledningsorganet.”</blockquote>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<div class="lines"><p class="lines-label">Egna anteckningar</p><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+<section class="part"><p class="part-letter">Del C</p><h2 id="del-c">Utvärderingsblad</h2><p class="part-sub">Fylls i av observatören eller dokumentatören under övningen.</p><p class="part-disclaimer">Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.</p></section>
+<p>Sätt ett värde per rad. <strong>0</strong> = visades inte · <strong>1</strong> = visades delvis eller först efter stöd från övningsledaren · <strong>2</strong> = visades självständigt, med namngiven roll och hänvisning till dokument</p>
+<div class="tablewrap"><table class="eval">
+<thead><tr><th>Mål</th><th>Vad du ska ha sett eller hört</th><th>Värde</th><th>Anteckning</th></tr></thead>
+<tbody>
+<tr><td>1. Aktivering</td><td>Planen aktiverades av en namngiven roll med hänvisning till aktiveringsvillkoren</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>1. Aktivering</td><td>Planen nåddes utan den primära miljön</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>1. Aktivering</td><td>Återställningsmålet kunde sägas som en tid</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>2. Byte till reservmiljö</td><td>Varje steg fick ägare, instruktion och tid, eller markerades som lucka</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>2. Byte till reservmiljö</td><td>Beroenden utanför reservmiljön identifierades</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>2. Byte till reservmiljö</td><td>Summan av tid jämfördes med återställningsmålet</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>2. Byte till reservmiljö</td><td>Datum för senaste tekniska byte var känt</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>3. Antaganden vid angrepp</td><td>Gruppen identifierade att reservmiljön delar inloggning med den primära</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>3. Antaganden vid angrepp</td><td>Beslutet om byte omprövades och motiveringen loggades</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>4. Kriskommunikation</td><td>Utsedd talesperson och reserv fanns</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>4. Kriskommunikation</td><td>En kanal utanför den primära miljön fungerade</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>4. Kriskommunikation</td><td>Budskap till kunder och personal skrevs på utsatt tid, utan spekulation</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>5. Dokumentation och ledningsorgan</td><td>En logg fördes från start</td><td>0 · 1 · 2</td><td></td></tr>
+<tr><td>5. Dokumentation och ledningsorgan</td><td>Rapportering av brister till ledningsorganet fick ägare och datum</td><td>0 · 1 · 2</td><td></td></tr>
+</tbody></table></div>
+<div class="lines"><p class="lines-label">Tre saker som fungerade</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+<div class="lines"><p class="lines-label">Tre saker som saknades eller gick fel</p><div class="line"></div><div class="line"></div><div class="line"></div></div>
+<div class="lines"><p class="lines-label">Tog något inspel längre tid än planerat? Vilket, och varför?</p><div class="line"></div><div class="line"></div></div>
+<section class="part"><p class="part-letter">Del D</p><h2 id="del-d">Bevismall: övningsprotokoll</h2><p class="part-sub">Kunden sparar det ifyllda protokollet med bilagor.</p><p class="part-disclaimer">Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.</p></section>
+<p>Protokollet är utformat efter kravet att testresultat ska dokumenteras och att brister ska analyseras, åtgärdas och rapporteras till ledningsorganet. Ingen tillsynsmyndighet har granskat mallen.</p>
+<div class="legal kind-eu">
+<p class="legal-head"><span class="legal-cite">Delegerad förordning (EU) 2024/1774, Artikel 25.5</span> <span class="badge">EU-förordning</span></p>
+<blockquote>”Finansiella entiteter ska dokumentera resultaten av den testning som avses i punkt 1. Alla brister som identifieras till följd av denna testning ska analyseras, åtgärdas och rapporteras till ledningsorganet.”</blockquote>
+<p class="legal-src">Källa: <a href="http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1</a> · senast verifierad 2026-11-14</p>
+</div>
+<h4>1. Uppgifter om övningen</h4>
+<div class="fields">
+<div class="field"><span class="field-label">Organisation (juridiskt namn, org.nr)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Övningens namn och version</span><span class="field-blank"></span><span class="field-hint">Övning 6: DORA: årligt skrivbordstest av IKT-kontinuitetsplanen och kriskommunikationen, Plainproof version 0.1</span></div>
+<div class="field"><span class="field-label">Datum, starttid och sluttid</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Plats eller mötesform</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Övningsledare (namn, organisation)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Dokumentatör (namn, organisation)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Avvikelser från manuset (anpassningar, överhoppade inspel)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Entitetstyp, och om förenklad IKT-riskhanteringsram (artikel 16) gäller</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Planer som testades (namn, version, datum)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Scenario och funktion som testades; tredjepartsleverantörer som ingick i scenariot</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Testform</span><span class="field-blank"></span><span class="field-hint">Skrivbordstest. Inget tekniskt byte till reservkapacitet och ingen återläsning ingick.</span></div>
+<div class="field"><span class="field-label">Brister rapporterade till ledningsorganet (datum, forum)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Planerat datum för tekniskt byte till reservmiljö</span><span class="field-blank"></span></div>
+</div>
+<h4>2. Krav som övningen ger underlag för</h4>
+<div class="tablewrap"><table class="map">
+<thead><tr><th>Bestämmelse</th><th>Vad protokollet visar</th><th>Källa</th></tr></thead>
+<tbody>
+<tr><td>DORA, förordning (EU) 2022/2554, Artikel 11.6 första och andra stycket<br>(EU-förordning)</td><td>Protokollet dokumenterar ett scenariobaserat test av IKT-kontinuitetsplanen (led a) och ett test av kriskommunikationsplanen (led b), med datum. Se nedan vad ett skrivbordstest inte täcker.</td><td><a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">källa</a><br>verifierad 2026-11-14</td></tr>
+<tr><td>DORA, förordning (EU) 2022/2554, Artikel 11.4<br>(EU-förordning)</td><td>Scenariot utgår från en kritisk funktion som drivs hos en tredjepartsleverantör av IKT-tjänster.</td><td><a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">källa</a><br>verifierad 2026-11-14</td></tr>
+<tr><td>Delegerad förordning (EU) 2024/1774, Artikel 25.2 a, b och d<br>(EU-förordning)</td><td>Scenariot är allvarligt men troligt, innefattar tredjepartsleverantören och prövar planens antaganden om styrning och kriskommunikation.</td><td><a href="http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">källa</a><br>verifierad 2026-11-14</td></tr>
+<tr><td>Delegerad förordning (EU) 2024/1774, Artikel 25.5<br>(EU-förordning)</td><td>Del D är testdokumentationen. Avsnitten Iakttagelser, Åtgärder och Uppföljning motsvarar analysera, åtgärda och rapportera till ledningsorganet.</td><td><a href="http://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">källa</a><br>verifierad 2026-11-14</td></tr>
+<tr><td>DORA, förordning (EU) 2022/2554, Artikel 14.3<br>(EU-förordning)</td><td>Inspel 4 visar om en talesperson är utsedd och kan agera.</td><td><a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">källa</a><br>verifierad 2026-11-14</td></tr>
+<tr><td>DORA, förordning (EU) 2022/2554, Artikel 11.8<br>(EU-förordning)</td><td>Inspel 6 prövar vilken dokumentation som förs när planen är aktiverad.</td><td><a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">källa</a><br>verifierad 2026-11-14</td></tr>
+<tr><td>DORA, förordning (EU) 2022/2554, Artikel 5.4<br>(EU-förordning)</td><td>Om ledningsorganets medlemmar deltar kan protokollet ingå i underlaget för deras kunskapsuppbyggnad. Det ersätter inte särskild utbildning.</td><td><a href="http://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0024.03/DOC_1" rel="noopener noreferrer">källa</a><br>verifierad 2026-11-14</td></tr>
+</tbody></table></div>
+<p class="small">Kontrollera själva att bestämmelserna gäller er verksamhet och att lydelsen inte har ändrats efter verifieringsdatumet.</p>
+<h4>3. Deltagare</h4>
+<div class="tablewrap"><table class="blank">
+<thead><tr><th>Namn</th><th>Roll eller funktion</th><th>Organisation</th><th>Närvarade hela tiden (ja/nej)</th></tr></thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h4>4. Beslut och bedömningar under övningen</h4>
+<div class="tablewrap"><table class="blank">
+<thead><tr><th>Tid</th><th>Beslut eller bedömning</th><th>Fattat av (roll)</th><th>Motivering eller underlag</th></tr></thead>
+<tbody>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h4>5. Iakttagelser</h4>
+<div class="tablewrap"><table class="blank">
+<thead><tr><th>Nr</th><th>Iakttagelse (vad saknades, var otydligt eller fungerade inte)</th><th>Berörd rutin eller berört dokument</th><th>Allvar (låg/medel/hög)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h4>6. Åtgärder</h4>
+<p>Varje iakttagelse med medel eller hög allvarlighet ska ha en åtgärd med ansvarig roll och slutdatum. För över åtgärderna till organisationens åtgärdsplan.</p>
+<div class="tablewrap"><table class="blank">
+<thead><tr><th>Nr</th><th>Åtgärd</th><th>Ansvarig roll</th><th>Klart senast</th><th>Uppföljd (datum, resultat)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h4>7. Samlad bedömning per mål</h4>
+<div class="tablewrap"><table class="blank">
+<thead><tr><th>Mål</th><th>Uppnått (ja/delvis/nej)</th><th>Kommentar</th></tr></thead>
+<tbody>
+<tr><td>1. Aktivering</td><td></td><td></td></tr>
+<tr><td>2. Byte till reservmiljö</td><td></td><td></td></tr>
+<tr><td>3. Antaganden vid angrepp</td><td></td><td></td></tr>
+<tr><td>4. Kriskommunikation</td><td></td><td></td></tr>
+<tr><td>5. Dokumentation och ledningsorgan</td><td></td><td></td></tr>
+</tbody></table></div>
+<h4>8. Uppföljning</h4>
+<div class="fields">
+<div class="field"><span class="field-label">Protokollet redovisat för ledningen (datum, forum)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Åtgärderna införda i åtgärdsplanen (datum)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Övningen noterad i utbildnings- och övningsplanen (datum)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Nästa övning planerad (månad, typ)</span><span class="field-blank"></span></div>
+</div>
+<h4>9. Underskrifter</h4>
+<div class="fields">
+<div class="field"><span class="field-label">Övningsledare (namn, datum, underskrift)</span><span class="field-blank"></span></div>
+<div class="field"><span class="field-label">Ansvarig chef hos organisationen (namn, roll, datum, underskrift)</span><span class="field-blank"></span></div>
+</div>
+<h4>10. Bilagor</h4>
+<ul class="check"><li><span class="box" aria-hidden="true"></span>Deltagarmaterialet (Del B) i den version som delades ut</li><li><span class="box" aria-hidden="true"></span>Ifyllt utvärderingsblad (Del C)</li><li><span class="box" aria-hidden="true"></span>Dokumentatörens anteckningar</li><li><span class="box" aria-hidden="true"></span>Ifylld stegtabell ur Del B</li><li><span class="box" aria-hidden="true"></span>Budskapen från inspel 4</li><li><span class="box" aria-hidden="true"></span>Loggen som fördes under testet</li></ul>
+</main>
+<footer class="site-footer">
+<p><strong>Plainproof</strong> · version 0.1 · byggd 2026-11-14 · lagrum senast verifierade 2026-11-14</p>
+<p>Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.</p>
+<p>Fel eller synpunkter: <a href="https://github.com/plainproof/ovningsbibliotek/issues" rel="noopener noreferrer">Öppna ett ärende (Issue) i Plainproofs repo</a></p>
+</footer>
+</body>
+</html>

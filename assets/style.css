@@ -1,0 +1,189 @@
+/* Plainproof övningsbibliotek – en stilmall, inga externa beroenden. */
+:root {
+  --ink: #1b1f24;
+  --muted: #56606b;
+  --line: #cfd6dd;
+  --paper: #ffffff;
+  --wash: #f4f6f8;
+  --accent: #14506e;
+  --accent-wash: #e8f1f5;
+  --warn: #8a4b00;
+  --warn-wash: #fff5e6;
+  --say: #1d5c3a;
+  --say-wash: #edf6f0;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.55;
+}
+main, .site-header, .site-footer { max-width: 54rem; margin: 0 auto; padding: 0 1.1rem; }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid #f0b429; outline-offset: 2px; }
+
+.disclaimer {
+  margin: 0;
+  padding: .55rem 1.1rem;
+  background: var(--warn-wash);
+  border-bottom: 2px solid var(--warn);
+  color: #3d2a00;
+  font-size: .86rem;
+  text-align: center;
+}
+.site-header {
+  display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: baseline;
+  padding-top: .9rem; padding-bottom: .7rem; border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+.brand span { font-weight: 400; color: var(--muted); }
+.site-header nav { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .92rem; }
+.site-header nav a[aria-current="page"] { font-weight: 700; text-decoration: none; color: var(--ink); }
+.site-footer {
+  margin-top: 3rem; padding-top: 1rem; padding-bottom: 2rem;
+  border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem;
+}
+.site-footer p { margin: .3rem 0; }
+
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 1.6rem 0 .6rem; }
+h2 { font-size: 1.3rem; margin: 2rem 0 .5rem; padding-top: .3rem; }
+h3 { font-size: 1.08rem; margin: 1.5rem 0 .4rem; }
+h4 { font-size: 1rem; margin: 1.2rem 0 .3rem; }
+p { margin: .5rem 0; }
+.lead { font-size: 1.1rem; color: #2b333b; }
+.small { font-size: .84rem; color: var(--muted); }
+ul, ol { padding-left: 1.4rem; margin: .5rem 0; }
+li { margin: .25rem 0; }
+
+.tablewrap { overflow-x: auto; margin: .7rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid var(--line); padding: .4rem .55rem; vertical-align: top; text-align: left; }
+th { background: var(--wash); font-weight: 600; }
+table.blank td { height: 2.2rem; }
+table.blank.tall td { height: 4.2rem; }
+table.eval td:nth-child(3) { white-space: nowrap; text-align: center; }
+table.eval td:nth-child(4) { width: 28%; }
+table.schedule td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+table.twocol td { width: 50%; }
+table.facts td { font-size: .88rem; }
+
+ul.check { list-style: none; padding-left: 0; }
+ul.check li { display: flex; gap: .55rem; align-items: flex-start; }
+.box {
+  flex: 0 0 auto; width: .95rem; height: .95rem; margin-top: .28rem;
+  border: 1.5px solid var(--ink); border-radius: 2px; background: #fff;
+}
+
+.legal {
+  margin: .8rem 0; padding: .6rem .85rem;
+  border: 1px solid var(--line); border-left: 5px solid var(--accent);
+  background: var(--accent-wash); border-radius: 3px;
+}
+.legal.kind-allmant-rad { border-left-style: dashed; }
+.legal-head { margin: 0 0 .25rem; font-weight: 600; }
+.badge {
+  display: inline-block; margin-left: .35rem; padding: 0 .45rem;
+  border: 1px solid var(--accent); border-radius: 999px;
+  font-size: .72rem; font-weight: 600; color: var(--accent); background: #fff;
+  vertical-align: middle;
+}
+.legal blockquote { margin: .3rem 0; padding: 0; font-style: normal; }
+.legal-how { margin: .35rem 0 0; font-size: .92rem; }
+.legal-src { margin: .35rem 0 0; font-size: .78rem; color: var(--muted); overflow-wrap: anywhere; }
+
+.note { margin: .9rem 0; padding: .6rem .85rem; border-radius: 3px; border: 1px solid var(--line); background: var(--wash); }
+.note.warn { background: var(--warn-wash); border-color: #e2b877; }
+.note-title { margin: 0 0 .2rem; font-weight: 700; }
+.note ul { margin: .2rem 0; }
+
+.say {
+  margin: .6rem 0; padding: .55rem .85rem;
+  background: var(--say-wash); border-left: 5px solid var(--say); border-radius: 3px;
+}
+.say-title {
+  margin: 0 0 .15rem; font-size: .74rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--say);
+}
+.say p { margin: .2rem 0; }
+
+.inject { margin: 1.2rem 0; padding: .8rem .95rem; border: 1.5px solid var(--ink); border-radius: 4px; }
+.inject-head { margin: 0; display: flex; flex-wrap: wrap; gap: .3rem .9rem; align-items: baseline; }
+.inject-nr { font-weight: 700; }
+.inject-time { color: var(--muted); font-size: .9rem; }
+.inject h4 { margin: .2rem 0 .4rem; font-size: 1.08rem; }
+.inject-label { margin: .7rem 0 .1rem; font-weight: 600; font-size: .92rem; }
+.inject-task, .inject-stuck { margin: .6rem 0 0; font-size: .94rem; }
+.inject-stuck { color: #3b434b; }
+
+.part { margin: 3rem 0 1rem; padding: .8rem 1rem; background: var(--ink); color: #fff; border-radius: 4px; }
+.part-letter { margin: 0; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; opacity: .8; }
+.part h2 { margin: 0; padding: 0; color: #fff; font-size: 1.45rem; }
+.part-sub { margin: .15rem 0 0; opacity: .9; font-size: .92rem; }
+.part-disclaimer { margin: .35rem 0 0; font-size: .74rem; opacity: .8; }
+
+.lines { margin: .9rem 0; }
+.lines-label { font-weight: 600; margin: 0 0 .2rem; }
+.line { border-bottom: 1px solid #8a949e; height: 1.7rem; }
+
+.fields { margin: .6rem 0; }
+.field { display: grid; grid-template-columns: minmax(11rem, 38%) 1fr; gap: .2rem .8rem; align-items: end; padding: .35rem 0; }
+.field-label { font-size: .9rem; }
+.field-blank { border-bottom: 1px solid #8a949e; min-height: 1.5rem; }
+.field-hint { grid-column: 2; font-size: .78rem; color: var(--muted); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .8rem; margin: 1.4rem 0; }
+.card { display: block; padding: .8rem .9rem; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; color: var(--ink); background: var(--wash); }
+.card:hover { border-color: var(--accent); }
+.card-title { display: block; font-weight: 700; color: var(--accent); }
+.card-body { display: block; font-size: .88rem; margin-top: .2rem; }
+
+@media (max-width: 34rem) {
+  html { font-size: 16px; }
+  .field { grid-template-columns: 1fr; }
+  .field-hint { grid-column: 1; }
+}
+
+/* ------------------------------------------------------------------ utskrift */
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+@media print {
+  html { font-size: 10.5pt; }
+  body { background: #fff; }
+  main, .site-header, .site-footer { max-width: none; padding: 0; }
+  .site-header nav, .cards { display: none; }
+  .site-header { border: 0; padding: 0 0 2mm; }
+  .disclaimer { border: 1px solid #000; background: #fff; color: #000; padding: 1.5mm 2mm; margin-bottom: 3mm; font-size: 8.5pt; }
+  a { color: #000; text-decoration: none; }
+  .legal-src a, .small a { text-decoration: underline; }
+  h1 { font-size: 17pt; margin-top: 2mm; }
+  h2, h3, h4 { break-after: avoid; }
+  .part { break-before: page; margin-top: 0; background: #fff; color: #000; border: 2px solid #000; }
+  .part h2 { color: #000; }
+  .part-letter, .part-sub, .part-disclaimer { opacity: 1; }
+  .pagebreak { break-before: page; }
+  .inject, .legal, .note, .say, .field, tr { break-inside: avoid; }
+  .legal, .note, .say { background: #fff; }
+  .legal { border-left-width: 4px; }
+  th { background: #eee; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .tablewrap { overflow: visible; }
+  .site-footer { margin-top: 6mm; font-size: 8pt; color: #000; }
+
+  /* Ensidigt MSP-erbjudande: ska rymmas på en A4. */
+  body.onepager { font-size: 8.6pt; line-height: 1.32; }
+  body.onepager .site-header { display: none; }
+  body.onepager h1 { font-size: 15pt; margin: 0 0 1mm; }
+  body.onepager h2 { font-size: 10.5pt; margin: 2.6mm 0 .8mm; padding: 0; }
+  body.onepager p, body.onepager ul { margin: .9mm 0; }
+  body.onepager li { margin: .4mm 0; }
+  body.onepager .lead { font-size: 9.6pt; }
+  body.onepager .small { font-size: 7.4pt; }
+  body.onepager table { font-size: 8.2pt; }
+  body.onepager th, body.onepager td { padding: 1mm 1.6mm; }
+  body.onepager .tablewrap, body.onepager .note { margin: 1.4mm 0; }
+  body.onepager .note { padding: 1.2mm 2mm; }
+  body.onepager .site-footer { margin-top: 2mm; padding: 1mm 0 0; font-size: 7pt; }
+  body.onepager .site-footer p { margin: 0; }
+  body.onepager .site-footer p:nth-child(2) { display: none; }
+}
