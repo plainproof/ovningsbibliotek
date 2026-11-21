@@ -31,7 +31,7 @@ Uppskattningar, inte uppmätta värden. Övningarna är inte provkörda med rikt
 
 ## Det vi vill veta av er
 
-Biblioteket är ett test. Vi undersöker om driftleverantörer vill ha mer än lösa övningar: ett återkommande program per kund, med årsplan, scenarier byggda på kundens egen systemkarta, och lagstöd som hålls verifierat. Det programmet finns inte att köpa i dag och har inget pris. Skulle ni använda det? Vad måste det innehålla?
+Biblioteket är ett test. Vi undersöker om driftleverantörer vill ha mer än lösa övningar: ett återkommande program per kund, med årsplan, scenarier byggda på kundens egen systemkarta, och lagstöd som hålls verifierat. Det programmet har nu ett pris och en egen sida: [Licens för övningsprogrammet](pris.md). Betalning är inte öppnad ännu – vi mäter först om priset möter verklig efterfrågan. Vad måste programmet innehålla för att vara värt det? Skriv till oss.
 
 ## Hör av er
 
@@ -42,10 +42,10 @@ Biblioteket är ett test. Vi undersöker om driftleverantörer vill ha mer än l
 > **Vad vi inte lovar**  
 > - Materialet är inte juridisk rådgivning. Ingen myndighet har granskat det.
 > - En genomförd övning är inget intyg om att kunden uppfyller ett krav.
-> - Inget pris, ingen leveranstid och inget stöd på plats utlovas.
+> - Ingen leveranstid och inget stöd på plats utlovas. Licensens pris står på [prissidan](pris.md); betalning är inte öppnad ännu.
 
 ---
 
-*Plainproof · version 0.1 · byggd 2026-11-14 · lagrum senast verifierade 2026-11-14.*  
+*Plainproof · version 0.2 · byggd 2026-11-21 · lagrum senast verifierade 2026-11-14.*  
 *Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.*  
 Fel eller synpunkter: [Öppna ett ärende (Issue) i Plainproofs repo](https://github.com/plainproof/ovningsbibliotek/issues)

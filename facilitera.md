@@ -110,6 +110,6 @@ Uppskattningar per övning. De är inte uppmätta – övningarna är inte provk
 
 ---
 
-*Plainproof · version 0.1 · byggd 2026-11-14 · lagrum senast verifierade 2026-11-14.*  
+*Plainproof · version 0.2 · byggd 2026-11-21 · lagrum senast verifierade 2026-11-14.*  
 *Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.*  
 Fel eller synpunkter: [Öppna ett ärende (Issue) i Plainproofs repo](https://github.com/plainproof/ovningsbibliotek/issues)

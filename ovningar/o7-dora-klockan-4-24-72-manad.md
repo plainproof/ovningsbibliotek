@@ -483,7 +483,7 @@ Protokollet är utformat efter kravet att testresultat ska dokumenteras och att 
 | Fält | Fyll i |
 | --- | --- |
 | Organisation (juridiskt namn, org.nr) |   |
-| Övningens namn och version | *Övning 7: DORA-klockan: 4 timmar, 24 timmar, 72 timmar, en månad, Plainproof version 0.1* |
+| Övningens namn och version | *Övning 7: DORA-klockan: 4 timmar, 24 timmar, 72 timmar, en månad, Plainproof version 0.2* |
 | Datum, starttid och sluttid |   |
 | Plats eller mötesform |   |
 | Övningsledare (namn, organisation) |   |
@@ -595,6 +595,6 @@ Varje iakttagelse med medel eller hög allvarlighet ska ha en åtgärd med ansva
 
 ---
 
-*Plainproof · version 0.1 · byggd 2026-11-14 · lagrum senast verifierade 2026-11-14.*  
+*Plainproof · version 0.2 · byggd 2026-11-21 · lagrum senast verifierade 2026-11-14.*  
 *Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.*  
 Fel eller synpunkter: [Öppna ett ärende (Issue) i Plainproofs repo](https://github.com/plainproof/ovningsbibliotek/issues)

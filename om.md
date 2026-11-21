@@ -8,7 +8,7 @@ Utskriftsvänlig version av den här sidan: <https://plainproof.github.io/ovning
 
 Plainproof publicerar öppet övnings- och kontrollmaterial för verksamheter med regelkrav. Plainproof är ingen myndighet, ingen advokatbyrå och inget certifieringsorgan, och har inget uppdrag från någon av dem.
 
-Det här biblioteket är version 0.1, byggd 2026-11-14. Det finns för att ta reda på om färdiga, lagstödda övningar är användbara för verksamheter och deras driftleverantörer.
+Det här biblioteket är version 0.2, byggd 2026-11-21. Det finns för att ta reda på om färdiga, lagstödda övningar är användbara för verksamheter och deras driftleverantörer.
 
 ## Metod
 
@@ -31,7 +31,7 @@ Det här biblioteket är version 0.1, byggd 2026-11-14. Det finns för att ta re
 
 ### Kända begränsningar
 
-- **Inte provkörda.** Ingen av övningarna har genomförts med en riktig grupp när version 0.1 publiceras. Tiderna i körschemana är uppskattningar.
+- **Inte provkörda.** Ingen av övningarna har genomförts med en riktig grupp när version 0.2 publiceras. Tiderna i körschemana är uppskattningar.
 - **Inte granskade.** Varken jurist eller tillsynsmyndighet har granskat materialet.
 - **EU-texterna är lästa i ursprunglig lydelse.** EUR-Lex var otillgängligt den 2026-11-14; senare ändringar är inte kontrollerade.
 - **Sektorer.** Scenarierna utgår från en sektor var. Den som leder övningen måste själv kontrollera vilka kriterier som gäller kundens sektor.
@@ -56,10 +56,11 @@ Rättelser förs in i loggen nedan med datum. Fel i lagstöd rättas före allt 
 | Datum | Version | Vad som ändrades |
 | --- | --- | --- |
 | 2026-11-14 | 0.1 | Första versionen. Sju övningar. Lagrum verifierade 2026-11-14. |
+| 2026-11-21 | 0.2 | Prissida och kassasida tillagda (licens för övningsprogrammet). MSP-sidans stycke ”Det vi vill veta av er” uppdaterat med länk dit. Inga ändringar i övningar eller lagstöd. |
 
 ## Licens
 
-Bibliotekets egna texter får användas, ändras och spridas fritt, även kommersiellt, om källan anges: ”Plainproof övningsbibliotek, version 0.1”. Licensen är Creative Commons Erkännande 4.0 Internationell (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/). Citat ur lagar, föreskrifter och EU-rättsakter tillhör inte biblioteket.
+Bibliotekets egna texter får användas, ändras och spridas fritt, även kommersiellt, om källan anges: ”Plainproof övningsbibliotek, version 0.2”. Licensen är Creative Commons Erkännande 4.0 Internationell (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/). Citat ur lagar, föreskrifter och EU-rättsakter tillhör inte biblioteket.
 
 ## Integritet
 
@@ -71,6 +72,6 @@ Materialet är övningsmaterial och allmän information. Det är inte juridisk r
 
 ---
 
-*Plainproof · version 0.1 · byggd 2026-11-14 · lagrum senast verifierade 2026-11-14.*  
+*Plainproof · version 0.2 · byggd 2026-11-21 · lagrum senast verifierade 2026-11-14.*  
 *Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.*  
 Fel eller synpunkter: [Öppna ett ärende (Issue) i Plainproofs repo](https://github.com/plainproof/ovningsbibliotek/issues)

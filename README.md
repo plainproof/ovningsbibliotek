@@ -84,10 +84,11 @@ Ett sätt att fördela övningarna över ett år. Anpassa efter era egna risker 
 - [Leda en övning](facilitera.md) – Så leder du en skrivbordsövning utan extern expert: bemanning, förberedelser, svåra lägen.
 - [Lagstöd](lagstod.md) – Alla hänvisningar med citat, källa och datum. Och det som inte är verifierat.
 - [För MSP:er](msp-erbjudande.md) – Ensidigt erbjudande: vad ni får, vad kunden får, vad det kostar er i tid.
+- [Licens för övningsprogrammet](pris.md) – Vad som ingår, vad det kostar och läget för betalning.
 - [Om, metod och rättelser](om.md) – Hur materialet är framtaget, kända begränsningar och hur du rapporterar fel.
 
 ---
 
-*Plainproof · version 0.1 · byggd 2026-11-14 · lagrum senast verifierade 2026-11-14.*  
+*Plainproof · version 0.2 · byggd 2026-11-21 · lagrum senast verifierade 2026-11-14.*  
 *Övningsmaterial – inte juridisk rådgivning. Er organisation ansvarar själv för sin regelefterlevnad och för att kontrollera att hänvisningarna gäller er verksamhet.*  
 Fel eller synpunkter: [Öppna ett ärende (Issue) i Plainproofs repo](https://github.com/plainproof/ovningsbibliotek/issues)
